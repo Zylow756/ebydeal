@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://www.ebydeal.com/web/img/b/sitemap.xml
